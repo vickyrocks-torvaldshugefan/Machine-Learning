@@ -1,10 +1,7 @@
 # 🌀 Curly vs Straight Hair Classification
 ### DataTalksClub Machine Learning Zoomcamp 2026 — Homework 8
 
-[![Python](https://shields.io)](https://python.org)
-[![PyTorch](https://shields.io)](https://pytorch.org)
-[![Jupyter](https://shields.io)](https://jupyter.org)
-[![View Notebook](https://shields.io)](https://github.com/vickyrocks-torvaldshugefan/Machine-Learning/blob/main/HomeWork-8/HomeWork8.ipynb)
+**[Python 3.10+](https://python.org)** • **[PyTorch](https://pytorch.org)** • **[Jupyter Notebook](https://jupyter.org)** •  **[View HomeWork8.ipynb](https://github.com)**
 
 A binary image classification project using **PyTorch** to distinguish between curly-haired and straight-haired people. This project explores CNN fundamentals, binary classification, model training, evaluation, and data augmentation.
 
