@@ -1,4 +1,4 @@
-# 🚀 DataTalksClub ML Zoomcamp 2026
+# 🚀 DataTalksClub ML 
 # Module 10 · Kubernetes
 
 <div align="center">
